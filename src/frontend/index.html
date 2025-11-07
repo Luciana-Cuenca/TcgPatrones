@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mini Pokémon TCG Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; margin: 24px; }
+    header { display: flex; justify-content: space-between; align-items: center; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+    .card { border: 1px solid #ddd; border-radius: 12px; padding: 12px; box-shadow: 0 2px 6px rgba(0,0,0,0.06); }
+    .card h3 { margin: 8px 0; }
+    .badge { font-size: 12px; padding: 2px 8px; border-radius: 999px; background: #eee; }
+    .actions { display: flex; gap: 8px; margin-top: 8px; }
+    button { padding: 8px 12px; border-radius: 8px; border: 1px solid #ccc; background: #fafafa; cursor: pointer; }
+    button:hover { background: #f0f0f0; }
+    .cart { margin-top: 24px; border-top: 2px dashed #ddd; padding-top: 16px; }
+    .cart ul { list-style: none; padding: 0; }
+    .total { font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mini Pokémon TCG Store</h1>
+    <div><button id="checkoutBtn">Checkout</button></div>
+  </header>
+
+  <section>
+    <h2>Available Cards</h2>
+    <div id="cards" class="cards"></div>
+  </section>
+
+  <section class="cart">
+    <h2>Cart (client-side preview)</h2>
+    <ul id="cartList"></ul>
+  </section>
+
+  <section id="checkoutResult" style="display:none;">
+    <h2>Payment Result</h2>
+    <div id="resultContainer"></div>
+  </section>
+
+  <!-- In dev: use TS compiled outputs in /dist (simple, no bundler) -->
+  <script type="module" src="/dist/app.js"></script>
+</body>
+</html>

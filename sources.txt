@@ -1,0 +1,13 @@
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\App.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\controllers\AddToCartRequest.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\controllers\CardsController.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\controllers\CheckoutResponse.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\domain\Card.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\domain\DiscountFactory.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\domain\DiscountStrategy.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\domain\RareDiscount.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\domain\Rarity.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\domain\UltraRareDiscount.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\repository\CardsRepository.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\routes\Router.java
+C:\Users\Luciana Cuenca G¢mez\Desktop\TCGShop\tcg-store\src\backend\services\StoreService.java
